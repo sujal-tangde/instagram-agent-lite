@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Downloaded reels, frames, transcripts
+downloads/
+# Instagram login cookies
+cookies*.txt
+*.cookies
+# Server state: auth database (users, token hashes), setup code, uploaded Instagram cookies
+data/
+.env
+# Local Claude Code state (the /reel command in .claude/commands is shared)
+.claude/settings.local.json
+.claude/*.lock
+.ruff_cache/

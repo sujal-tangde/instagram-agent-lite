@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "instagram": {
+      "command": "uv",
+      "args": ["run", "--extra", "transcribe", "instagram-agent"],
+      "env": {}
+    }
+  }
+}
